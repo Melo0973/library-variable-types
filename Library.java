@@ -8,4 +8,9 @@ public class Library {
         this.bookCount = count;
         totalBooks += count;
     }
+
+    public void showInfo() {
+        System.out.println("Library: " + libraryName);
+        System.out.println("Books: " + bookCount);
+    }
 }
