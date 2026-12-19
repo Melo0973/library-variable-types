@@ -17,4 +17,9 @@ public class Library {
     public static void showTotalBooks() {
         System.out.println("Total books in all libraries: " + totalBooks);
     }
+
+    public void calculateBorrowRate(int borrowed) {
+        double rate = (double) borrowed / bookCount * 100;
+        System.out.println("Borrow rate for " + libraryName + ": " + rate + "%");
+    }
 }
