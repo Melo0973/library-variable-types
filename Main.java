@@ -6,5 +6,7 @@ public class Main {
         a.showInfo();
         b.showInfo();
         c.showInfo();
+        a.calculateBorrowRate(125);
+        Library.showTotalBooks();
     }
 }
