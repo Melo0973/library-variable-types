@@ -2,4 +2,10 @@ public class Library {
     private String libraryName;
     private int bookCount;
     private static int totalBooks = 0;
+
+    public Library(String name, int count) {
+        this.libraryName = name;
+        this.bookCount = count;
+        totalBooks += count;
+    }
 }
