@@ -13,4 +13,8 @@ public class Library {
         System.out.println("Library: " + libraryName);
         System.out.println("Books: " + bookCount);
     }
+
+    public static void showTotalBooks() {
+        System.out.println("Total books in all libraries: " + totalBooks);
+    }
 }
